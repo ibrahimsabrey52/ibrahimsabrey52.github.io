@@ -12,6 +12,7 @@ function closeIntro() {
 if (intro) {
   let seen = false;
   try { seen = sessionStorage.getItem('introSeen') === '1'; } catch (e) {}
+  if (location.search.indexOf('nointro') > -1) seen = true;
   if (seen) {
     intro.classList.add('done');
   } else {
