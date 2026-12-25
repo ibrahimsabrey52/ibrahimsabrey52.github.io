@@ -348,7 +348,7 @@ footer p{margin:18px 0;color:rgba(255,255,255,.45);font-family:var(--mono);font-
   .hero{padding-top:110px;padding-bottom:120px;min-height:auto}
   .hero-name{flex-direction:column;align-items:flex-start;gap:0;font-size:clamp(2.9rem,16vw,4.8rem);line-height:1.02;padding-bottom:.2em}
   .portrait{position:relative;left:auto;bottom:auto;transform:none;margin:14px auto 0;width:min(64vw,260px)}
-  .portrait img{filter:none}
+  .portrait img{filter:none;-webkit-mask-image:linear-gradient(to bottom,#000 74%,rgba(0,0,0,0) 99%);mask-image:linear-gradient(to bottom,#000 74%,rgba(0,0,0,0) 99%)}
   .portrait .glow{opacity:.6;filter:blur(26px)}
   .hero-note{position:static;max-width:none;text-align:left!important;margin-top:18px}
   .hero-note.right{margin-top:12px}
